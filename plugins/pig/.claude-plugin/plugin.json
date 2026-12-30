@@ -1,0 +1,9 @@
+{
+  "name": "pig",
+  "description": "팀 공용 스킬 모음. grill: 계획과 결정을 라운드 단위로 집요하게 인터뷰해 합의에 이른다.",
+  "author": {
+    "name": "pigmalion-studio"
+  },
+  "homepage": "https://github.com/pigmalion-studio/claude-skills",
+  "license": "MIT"
+}
